@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+ <html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Dharkfery's elite cutz</title>
+   <style>
+     body {background-color: black; color: white; text-align: center;}
+     h1 {color:gold}
+     p {color:lightgray}
+     h2 {color:gold}
+     a {color: black; text-decoration: none; background-color: gold; padding: 12px 20px; border-radius: 8px; font-weight: bold; display: inline-block; margin-top: 24px;}
+     img {width: 140px; height: 200px; border-radius: 12px; object-fit: cover}
+     .box {display: flex; justify-content: center; border: 2px solid gold; border-radius: 16px; padding: 15px 15px 15px 45px; width: fit-content; margin: 20px auto;}
+     .box img {margin-left: -30px; opacity: 100%;}
+     p[class="price"] {color: #e8d9a0}
+     .info {border-top: 1px solid gray; padding-top: 20px;}
+   </style> 
+  </head>
+  <body>
+    <h1>DHARKFERRY'S ELITE CUTZ</h1>
+    <p>Clean fades, sharp tapers and neat beards.</p>
+    <h2>MY SERVICES</h2>
+    <div class="box">
+    <img src="taper1.png" alt="side view of a fresh taper fade">
+    <img src="taper2.jpg" alt="clean taper from the front">
+    <img src="taper3.jpg" alt="finished fade with sharp line up">
+    </div>
+    <p class="price">Fade - &#8358;2,000</p>
+    <p class="price">Taper -  &#8358;2,000</p>
+    <p class="price">Beard work - &#8358;500</p>
+    <p class="price">Fade &amp; Dye - &#8358;3,000</p>
+    <p class="price">Sharp lineup -  &#8358;1,000</p>
+    <div class="info">
+    <p>Open every day. Book ahead on WhatsApp.</p>
+    <p>Based in Ifo, Ogun State. Home and school services available.</p>
+    </div>
+        <a href="https://wa.me/2349074501852">Book on WhatsApp</a>
+  </body>
+ </html>
