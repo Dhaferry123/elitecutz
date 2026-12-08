@@ -4,7 +4,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
    <title>Dharkfery's elite cutz</title>
    <style>
-     body {background-color: black; color: white; text-align: center; font-family: Arial, sans-serif}
+     body {background-color: black; color: white; text-align: center;}
      h1 {color:gold}
      p {color:lightgray}
      h2 {color:gold}
@@ -14,6 +14,7 @@
      .box img {margin-left: -30px; opacity: 100%;}
      p[class="price"] {color: #e8d9a0}
      .info {border-top: 1px solid gray; padding-top: 20px;}
+   button {background-color: black; color: gold; border: 2px solid gold; border-radius: 8px; padding: 10px 16px; font-size: 16px; margin: 4px;}
    </style> 
   </head>
   <body>
@@ -21,9 +22,9 @@
     <p>Clean fades, sharp tapers and neat beards.</p>
     <h2>MY SERVICES</h2>
     <div class="box">
-<img src="IMG-20260813-WA0008.jpg" alt="side view of a fresh taper fade">
-<img src="pm_1789473629905_cmp.jpg" alt="clean taper from the side">
-     <img src="pm_1789473627433_cmp.jpg" alt="finished fade with sharp line up">
+    <img src="taper1.png" alt="sideview of a fresh taper fade">
+    <img src="taper2.jpg" alt="clean taper from the side">
+    <img src="taper3.jpg" alt="finished fade with sharp line up">
     </div>
     <p class="price">Fade - &#8358;2,000</p>
     <p class="price">Taper -  &#8358;2,000</p>
@@ -34,6 +35,20 @@
     <p>Open every day. Book ahead on WhatsApp.</p>
     <p>Based in Ifo, Ogun State. Home and school services available.</p>
     </div>
-        <a href="https://wa.me/2349074501852">Book on WhatsApp</a>
-  </body>
+    <h2>What do you want today?</h2>
+<button onclick="choose('Fade', 2000)">Fade</button>
+<button onclick="choose('Taper', 2000)">Taper</button>
+<button onclick="choose('Beard work', 500)">Beard work</button>
+<button onclick="choose('Fade and Dye', 3000)">Fade and Dye</button>
+<button onclick="choose('Sharp lineup', 1000)">Sharp lineup</button>
+<p id="choice"></p>
+        <a id="book" href="https://wa.me/2349074501852">Book on WhatsApp</a>
+  
+  <script>
+function choose(service, price) {
+  document.getElementById("choice").innerText = service + " - \u20A6" + price;
+  let message = "Hi, I want a " + service + " (\u20A6" + price + ")";
+  document.getElementById("book").href = "https://wa.me/2349074501852?text=" + encodeURIComponent(message);
+}
+  </script></body>
  </html>
